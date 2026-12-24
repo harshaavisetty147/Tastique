@@ -1,0 +1,6 @@
+{
+  "name": "TASTIQUE",
+  "description": "Every Bite Tells a Story, Every Dish Creates a Memory. Discover real restaurants across Andhra Pradesh and Telangana, explore verified menus, and order authentic Indian food with live GPS delivery tracking.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
